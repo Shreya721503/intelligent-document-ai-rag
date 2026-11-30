@@ -1,1 +1,8 @@
 
+fastapi
+uvicorn
+streamlit
+pypdf
+requests
+python-multipart
+numpy
